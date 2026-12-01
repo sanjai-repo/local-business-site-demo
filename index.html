@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bright Future Academy | NEET & JEE Coaching (Demo)</title>
+  <meta name="description" content="Demo website: coaching centre with enquiry form to Google Sheets and a 24x7 FAQ chat." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="demo-banner">DEMO SITE: a sample built for local businesses. Your business name, photos and fees go here.</div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Bright Future <span>Academy</span></a>
+      <nav>
+        <a href="#courses">Courses</a>
+        <a href="#why">Why us</a>
+        <a href="#location">Location</a>
+        <a href="#enquire" class="btn btn-small">Enquire</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>NEET & JEE coaching that gets results</h1>
+        <p>Small batches, weekly tests and personal doubt-clearing. Trusted by 1,200+ students since 2014.</p>
+        <div class="hero-cta">
+          <a href="#enquire" class="btn">Book a free demo class</a>
+          <a id="wa-link" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp us</a>
+        </div>
+        <ul class="stats">
+          <li><strong>4.8★</strong><span>Google rating</span></li>
+          <li><strong>25</strong><span>Max per batch</span></li>
+          <li><strong>10 yrs</strong><span>Experience</span></li>
+        </ul>
+      </div>
+      <div class="hero-card">
+        <h3>New batches</h3>
+        <p><strong>NEET 2028 Foundation</strong><br/>Starts 6 Jan, Mon–Fri 5–8 pm</p>
+        <p><strong>JEE Main Crash Course</strong><br/>Starts 13 Jan, weekends 9 am–1 pm</p>
+        <a href="#enquire" class="btn btn-small">Reserve a seat</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" class="container section">
+    <h2>Courses & fees</h2>
+    <div class="grid">
+      <div class="card"><h3>NEET 2-Year</h3><p>Class 11 + 12, full syllabus, 3 mock tests every month.</p><p class="price">₹65,000 / year</p></div>
+      <div class="card"><h3>JEE Main + Advanced</h3><p>Physics, Chemistry, Maths with IIT-alumni faculty.</p><p class="price">₹72,000 / year</p></div>
+      <div class="card"><h3>Crash Course</h3><p>60 days of revision, PYQs and test series.</p><p class="price">₹18,000</p></div>
+      <div class="card"><h3>Class 9–10 Foundation</h3><p>Board + Olympiad preparation, small batches.</p><p class="price">₹30,000 / year</p></div>
+    </div>
+  </section>
+
+  <section id="why" class="section alt">
+    <div class="container">
+      <h2>Why parents choose us</h2>
+      <div class="grid">
+        <div class="card"><h3>Weekly tests</h3><p>Every Sunday, with results shared to parents on WhatsApp.</p></div>
+        <div class="card"><h3>Doubt sessions</h3><p>Daily 1-hour one-to-one doubt clearing.</p></div>
+        <div class="card"><h3>Study material</h3><p>Printed notes and DPPs included in the fee.</p></div>
+        <div class="card"><h3>Scholarships</h3><p>Up to 50% fee waiver based on our entrance test.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="enquire" class="container section">
+    <h2>Enquire / book a free demo class</h2>
+    <p class="muted">We call back within 2 working hours. Enquiries go straight to the centre's Google Sheet.</p>
+    <form id="lead-form" class="form">
+      <input name="name" placeholder="Student / parent name" required />
+      <input name="phone" placeholder="Phone number" pattern="[0-9+ ]{10,14}" required />
+      <select name="course" required>
+        <option value="">Course interested in</option>
+        <option>NEET 2-Year</option>
+        <option>JEE Main + Advanced</option>
+        <option>Crash Course</option>
+        <option>Class 9–10 Foundation</option>
+      </select>
+      <textarea name="message" placeholder="Any question? (optional)" rows="3"></textarea>
+      <!-- honeypot field against spam bots: humans never see it -->
+      <input name="website" class="hp" tabindex="-1" autocomplete="off" />
+      <button type="submit" class="btn">Send enquiry</button>
+      <p id="form-status" class="status" role="status"></p>
+    </form>
+  </section>
+
+  <section id="location" class="section alt">
+    <div class="container">
+      <h2>Visit us</h2>
+      <p>2nd Floor, Example Complex, Main Road, Your City 600001 · Mon–Sat 9 am–8 pm</p>
+      <iframe title="map" class="map" loading="lazy"
+        src="https://www.google.com/maps?q=Chennai%20Central&output=embed"></iframe>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">© 2026 Bright Future Academy (demo) · Site by [Your Name], web &amp; automation developer</div>
+  </footer>
+
+  <!-- FAQ chat widget -->
+  <button id="chat-toggle" class="chat-toggle" aria-label="Open chat">💬</button>
+  <div id="chat" class="chat hidden" aria-live="polite">
+    <div class="chat-head">Ask us anything <button id="chat-close" aria-label="Close chat">×</button></div>
+    <div id="chat-body" class="chat-body"></div>
+    <div class="chips" id="chips"></div>
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" placeholder="e.g. What are the fees?" autocomplete="off" />
+      <button class="btn btn-small" type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
